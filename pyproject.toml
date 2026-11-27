@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sign-dataset-quality-checker"
+version = "0.1.0"
+description = "Metadata-only validation of a synthetic labeled-image manifest"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+sign-dataset-qa = "sign_dataset_qa.cli:main"
+
+[tool.setuptools]
+packages = ["sign_dataset_qa"]
